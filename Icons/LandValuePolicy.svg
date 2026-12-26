@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2="0.25" y2="1">
+      <stop stop-color="#FFDF51"/><stop offset="1" stop-color="#B88213"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFFEF1"/><stop offset="1" stop-color="#FFEBA2"/>
+    </linearGradient>
+    <linearGradient id="plot" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#B8DC55"/><stop offset="1" stop-color="#40AD6C"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="0.3" y2="1">
+      <stop stop-color="#FFF68C"/><stop offset="1" stop-color="#FFBC18"/>
+    </linearGradient>
+  </defs>
+  <path fill="#2A251A" opacity=".34" d="M64 10 114 39V97L64 126 14 97V39Z"/>
+  <path fill="url(#rim)" d="M64 6 114 35V93L64 122 14 93V35Z"/>
+  <path fill="url(#face)" d="M64 15 106 39V89L64 113 22 89V39Z"/>
+  <path fill="#E1B440" opacity=".45" d="M22 39 64 15 106 39V43L64 19 22 43Z"/>
+  <path fill="#115450" d="M27 70 64 51 101 70V83L64 103 27 83Z"/>
+  <path fill="#188873" d="M27 70 64 89V103L27 83Z"/>
+  <path fill="url(#plot)" d="M27 70 64 50 101 70 64 90Z"/>
+  <path d="m45.5 60 37 20m-37 0 37-20" stroke="#E8FFA0" stroke-width="3"/>
+  <circle cx="64" cy="54" r="25" fill="#754808"/>
+  <circle cx="64" cy="52" r="23" fill="url(#coin)" stroke="#A97405" stroke-width="3"/>
+  <path d="M46 51a18 18 0 0 1 24-16" stroke="#FFFBCB" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M71.5 44C68 41 56 41 56 47.5S72 51 72 57.5 61 65 55.5 60M64 38v4m0 21v4" stroke="#80500A" stroke-width="5.5" stroke-linecap="round"/>
+</svg>

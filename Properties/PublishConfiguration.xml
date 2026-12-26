@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Publish>
+  <!-- Leave empty only for a new listing. For an update, supply its existing Paradox Mods ID. -->
+  <ModId Value="" />
+  <DisplayName Value="Land Value Customize" />
+  <ShortDescription Value="Adjust land value by district with a policy slider, gradual falloff and an optional residential rent buffer. 用行政区政策调节地价，影响向区外逐渐减弱，还可缓冲住宅新增租金。" />
+  <LongDescription>## Land Value Customize
+
+Give a waterfront district a premium or bring land prices down in an older neighborhood. Select the district, open **Policies** and check **Land Value Customize**. Try the default +80 in Offset mode. Resume the simulation and open the Land Value view to see the change.
+
+- **Offset** adds or subtracts land value points. **Target Value** moves local prices toward a nonnegative goal. Choose one mode per city.
+- The effect fades beyond the border. Select the district to see its range. Green and gold show an increase, blue a decrease. Road adjustments can be switched off separately.
+- Boost building upgrades, buffer residential rent alone, limit upgrades or leave building progression to the game. The first two strategies can offset part of the extra rent caused by a rise in road land value. The default is 40% of that increase.
+
+Tested on Windows with Cities: Skylines II 1.7.0f1. Back up your city and avoid stacking rent adjustments from multiple mods.
+
+**Before removal** · Keep the mod enabled. In each affected city, use Options → Land Value Customize → General → Clean Up All Mod Policies &amp; State. Resume simulation for a full rent cycle. Check LandValueCustomize.log for residuals and unresolved leases. When clear, save to a new slot, quit, disable the mod and reload that slot.
+
+## 许家印
+
+想提高滨水新区的地价，或降低老城区的地价？选中行政区，打开「政策」，勾选「许家印」。建议先试试默认的增量偏移 +80，恢复模拟后打开地价视图观察变化。
+
+- **增量偏移**按当地地价增减点数，**目标地价**让地价逐渐接近非负目标。每座城市单独保存模式。
+- 影响会向区外逐渐减弱。选中行政区可查看范围，绿金色表示上调，蓝色表示下调。道路地价联动可单独关闭。
+- 可选联动促升级、动态租金缓冲、风貌锁定或纯原版自然模拟。前两种策略可缓冲因道路地价上涨而新增的住宅租金，默认抵扣新增部分的 40%。
+
+已在 Windows 版《都市：天际线 II》1.7.0f1 上实测。请先备份城市，避免多个模组同时干预租金。
+
+**卸载前**请逐城备份，保持模组启用，在「选项 → 许家印 → 常规设置」执行「一键清理本模组政策与残留状态」。恢复模拟并等一轮调租，查看 LandValueCustomize.log，确认无残留和待核对旧租约后另存新档。退出游戏，禁用模组，再重启载入新档。</LongDescription>
+  <Thumbnail Value="Properties/Thumbnail.jpg" />
+  <Screenshot Value="Properties/Screenshots/01-policy-en.jpg" />
+  <Screenshot Value="Properties/Screenshots/02-policy-zh.jpg" />
+  <Screenshot Value="Properties/Screenshots/03-land-value-off.jpg" />
+  <Screenshot Value="Properties/Screenshots/04-land-value-on.jpg" />
+  <Screenshot Value="Properties/Screenshots/05-modes-zh.jpg" />
+  <Screenshot Value="Properties/Screenshots/06-rent-en.jpg" />
+  <Tag Value="Code Mod" />
+  <ModVersion Value="1.8.3" />
+  <GameVersion Value="1.7.*" />
+  <ChangeLog>1.8.3 • A new district badge shows a plot and a coin. Policy and Options titles now follow the game language. Existing policies, simulation settings and save data are unchanged.
+
+1.8.3 • 政策图标改为地块与金币徽章，政策和选项名称跟随游戏语言显示。保留原有政策、模拟设置与存档格式。</ChangeLog>
+  <Disclosure>AI assisted with code, the SVG policy icon, testing, documentation and translation. The uploader provided the cover artwork. The screenshots show live gameplay. The mod does not use AI during gameplay.</Disclosure>
+</Publish>
