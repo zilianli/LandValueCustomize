@@ -1,6 +1,6 @@
 # Land Value Customize
 
-[简体中文](README.zh-CN.md) · [Release notes](RELEASE.md) · Cities: Skylines II · v1.8.3
+[简体中文](README.zh-CN.md) · [Release notes](RELEASE.md) · Cities: Skylines II · v1.8.4
 
 <img src="Properties/Thumbnail.jpg" width="360" alt="Land Value Customize cover featuring a city planner and a growing skyline">
 
@@ -51,7 +51,7 @@ The residential buffer applies once per eligible rent recalculation. If a rise i
 Tested on Windows with Cities: Skylines II **1.7.0f1**. The game language selects the English or Simplified Chinese title. Use one copy of the mod.
 
 - **Paradox Mods** · Enable the subscription in your active playset and restart the game.
-- **Manual install** · Quit the game. Extract `LandValueCustomize-1.8.3.zip` into `%USERPROFILE%\AppData\LocalLow\Colossal Order\Cities Skylines II\Mods`. Keep the `Icons` folder beside `LandValueCustomize.dll` inside `LandValueCustomize`.
+- **Manual install** · Quit the game. Extract the ZIP from the [latest release](https://github.com/zilianli/LandValueCustomize/releases/latest) into `%USERPROFILE%\AppData\LocalLow\Colossal Order\Cities Skylines II\Mods`. Keep the `Icons` folder beside `LandValueCustomize.dll` inside `LandValueCustomize`.
 - **Existing cities** · Try a copy first. The policy ID and save format are unchanged from 1.8.2. Leases from 1.4 and 1.5 may need a full rent adjustment cycle. Large edits to district geometry can temporarily increase simulation work as road and grid caches refresh.
 
 ## Remove safely

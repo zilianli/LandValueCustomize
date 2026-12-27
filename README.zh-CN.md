@@ -1,6 +1,6 @@
 # 许家印
 
-[English](README.md) · [更新说明](RELEASE.md) · 都市：天际线 II · v1.8.3
+[English](README.md) · [更新说明](RELEASE.md) · 都市：天际线 II · v1.8.4
 
 <img src="Properties/Thumbnail.jpg" width="360" alt="模组封面，手拿指挥棒的城市规划师与城市天际线">
 
@@ -51,7 +51,7 @@
 已在 Windows 版《都市：天际线 II》**1.7.0f1** 上实测。游戏内的政策与选项名称跟随简体中文或英文界面切换。订阅版与本地版只启用一份。
 
 - **Paradox Mods** · 在当前播放集中启用订阅，重启游戏。
-- **手动安装** · 退出游戏，将 `LandValueCustomize-1.8.3.zip` 解压到 `%USERPROFILE%\AppData\LocalLow\Colossal Order\Cities Skylines II\Mods`。打开其中的 `LandValueCustomize` 文件夹，应能看到同级的 `LandValueCustomize.dll` 和 `Icons` 文件夹。
+- **手动安装** · 退出游戏，将[最新发行版](https://github.com/zilianli/LandValueCustomize/releases/latest)的压缩包解压到 `%USERPROFILE%\AppData\LocalLow\Colossal Order\Cities Skylines II\Mods`。打开其中的 `LandValueCustomize` 文件夹，应能看到同级的 `LandValueCustomize.dll` 和 `Icons` 文件夹。
 - **旧城升级** · 请先用副本测试。沿用 1.8.2 的政策标识和存档格式。1.4、1.5 的旧租约可能需要等待一轮原版调租。大范围修改区界后，重算格网和道路缓存会暂时增加模拟负担。
 
 ## 卸载前清理

@@ -4,7 +4,7 @@
     <Configurations>Debug;Release</Configurations>
     <AssemblyName>LandValueCustomize</AssemblyName>
     <RootNamespace>LandValueCustomize</RootNamespace>
-    <Version>1.8.3</Version>
+    <Version>1.8.4</Version>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <Nullable>disable</Nullable>
     <Deterministic>true</Deterministic>

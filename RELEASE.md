@@ -1,23 +1,23 @@
-# Land Value Customize 1.8.3
+# Land Value Customize 1.8.4
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
 ## English
 
-The district policy now has its own hexagonal badge, with a coin above a grid of land. English menus show **Land Value Customize** in both Policies and Options. The tooltip explains how to see the range and where to change the mode.
+Loading another city in the same session no longer carries over the previous city's land value offsets or its Offset or Target Value mode. Each city starts from its own saved data.
 
-This update keeps the same policy ID and save format. Existing district values carry over. No changes to rent calculations, lease migration or road simulation.
+Policies, settings and the save format are unchanged. Data that an earlier version already carried into a saved city stays in that save.
 
-**Install** · Exit the game. Use one copy of the mod. For manual installs, extract `LandValueCustomize-1.8.3.zip` into the local Mods folder with the Icons subfolder intact. Back up your city first.
+**Install** · Exit the game. Use one copy of the mod. For manual installs, extract the mod ZIP into the local Mods folder with the Icons subfolder intact. Back up your city first.
 
 **Removing the mod** · Run cleanup with the mod enabled for each affected city. Wait for rent checks to finish, then save to a new slot before disabling it. See the English guide for details.
 
 ## 简体中文
 
-新版为行政区政策增加了地块与金币六边形徽章，简体中文的政策栏、提示和设置页统一显示 **许家印**。政策提示里可以直接看到如何查看影响范围、在哪里切换地价模式。
+同一次游戏中载入另一座城市时，不再带入上一座城市的地价增量和数值模式。每座城市只使用自己存档里的数据。
 
-沿用原政策标识和存档格式，保留已设定的行政区数值。租金计算、旧租约迁移和道路模拟逻辑保持不变。
+政策、设置和存档格式保持不变。旧版已经带入并保存到城市里的数据，会继续留在该存档中。
 
-**安装** · 先备份城市并退出游戏。手动安装时，将 `LandValueCustomize-1.8.3.zip` 解压到本地 Mods 目录，保留 Icons 子目录。订阅版与本地版只启用一份。
+**安装** · 先备份城市并退出游戏。手动安装时，将模组压缩包解压到本地 Mods 目录，保留 Icons 子目录。订阅版与本地版只启用一份。
 
 **卸载** · 保持模组启用，逐城执行清理。等调租核对完成后另存新档，再禁用模组。详细步骤见中文说明。

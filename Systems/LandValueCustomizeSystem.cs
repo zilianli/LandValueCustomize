@@ -190,6 +190,7 @@ namespace LandValueCustomize.Systems
         private NativeList<Entity> m_CachedRoadKeys;
         private int m_SweepCursor;
         private bool m_HasActiveCellState;
+        private LandValueMode? m_ModeBeforeCity;
 
         public bool HasState => m_SmoothedRequestedDelta.IsCreated && m_ActualAppliedDelta.IsCreated;
         public bool HasActiveCellState => m_HasActiveCellState;
@@ -248,10 +249,34 @@ namespace LandValueCustomize.Systems
             base.OnDestroy();
         }
 
+        protected override void OnGamePreload(Purpose purpose, GameMode mode)
+        {
+            base.OnGamePreload(purpose, mode);
+            LeaveCity();
+        }
+
         protected override void OnGameLoadingComplete(Purpose purpose, GameMode mode)
         {
             base.OnGameLoadingComplete(purpose, mode);
             RestoreStateFromSave();
+        }
+
+        // Runs before the next city is read. The game's ClearSystem does not recognize the state
+        // entity, so without this it would survive and be restored into, then saved with, that city.
+        private void LeaveCity()
+        {
+            ClearRamState();
+            if (!m_SingletonStateQuery.IsEmptyIgnoreFilter)
+            {
+                EntityManager.DestroyEntity(m_SingletonStateQuery);
+            }
+
+            // Undo a mode that came from the old city's save, not one the player chose in the options.
+            if (m_ModeBeforeCity.HasValue && Mod.Settings != null)
+            {
+                Mod.Settings.ValueMode = m_ModeBeforeCity.Value;
+            }
+            m_ModeBeforeCity = null;
         }
 
         private void ClearRamState()
@@ -290,6 +315,7 @@ namespace LandValueCustomize.Systems
                     if (Mod.Settings.ValueMode != savedMode)
                     {
                         Mod.Log.Info($"Restored city LandValueMode from save header: {savedMode} (was {Mod.Settings.ValueMode})");
+                        m_ModeBeforeCity = Mod.Settings.ValueMode;
                         Mod.Settings.ValueMode = savedMode;
                     }
                 }

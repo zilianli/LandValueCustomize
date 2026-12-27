@@ -35,10 +35,10 @@ Tested on Windows with Cities: Skylines II 1.7.0f1. Back up your city and avoid 
   <Screenshot Value="Properties/Screenshots/05-modes-zh.jpg" />
   <Screenshot Value="Properties/Screenshots/06-rent-en.jpg" />
   <Tag Value="Code Mod" />
-  <ModVersion Value="1.8.3" />
+  <ModVersion Value="1.8.4" />
   <GameVersion Value="1.7.*" />
-  <ChangeLog>1.8.3 • A new district badge shows a plot and a coin. Policy and Options titles now follow the game language. Existing policies, simulation settings and save data are unchanged.
+  <ChangeLog>1.8.4 • Fixed land value offsets and the Offset or Target Value mode carrying over when you load another city in the same session. Existing policies, settings and save format are unchanged.
 
-1.8.3 • 政策图标改为地块与金币徽章，政策和选项名称跟随游戏语言显示。保留原有政策、模拟设置与存档格式。</ChangeLog>
+1.8.4 • 修复同一次游戏中载入另一座城市时，上一座城市的地价增量和数值模式被带入新城。原有政策、设置和存档格式不变。</ChangeLog>
   <Disclosure>AI assisted with code, the SVG policy icon, testing, documentation and translation. The uploader provided the cover artwork. The screenshots show live gameplay. The mod does not use AI during gameplay.</Disclosure>
 </Publish>
